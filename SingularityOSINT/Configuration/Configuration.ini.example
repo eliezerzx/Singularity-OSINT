@@ -1,0 +1,15 @@
+[Smtp]
+Status = Disabled
+Email = your@email.com
+Password = yourpassword
+Destination = destination@email.com
+Server = smtp.gmail.com
+Port = 587
+
+[Settings]
+Update_Password = YourUpdatePassword
+Api = your_whois_api_key_here
+Proxy_List = Proxies/Proxy_list.txt
+Log_Session = True
+Token = False
+path = /path/to/SingularityOSINT

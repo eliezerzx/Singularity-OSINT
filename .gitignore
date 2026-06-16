@@ -1,0 +1,33 @@
+# Configurações sensíveis (credenciais, API keys, senhas)
+SingularityOSINT/Configuration/Configuration.ini
+
+# Logs de sessão
+Logs/
+*.log
+
+# Temporários
+Temp/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# QR codes gerados
+QRCodes/
+
+# Proxies pessoais
+Proxies/Proxy_list.txt
+
+# Outros projetos / referências (opcional - remova se quiser incluir)
+referencias/
+cerberus-osint/
+
+# Ambientes virtuais Python
+venv/
+env/
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp

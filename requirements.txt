@@ -1,0 +1,5 @@
+phonenumbers==8.12.25
+PyQRCode==1.2.1
+requests==2.25.1
+beautifulsoup4==4.9.3
+pdfkit==1.0.0
